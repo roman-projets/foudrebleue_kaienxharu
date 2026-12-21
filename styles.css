@@ -1013,3 +1013,6 @@ footer {
 .cups span:last-child { opacity: 0; transform: translateX(30px); transition: opacity 1s .8s, transform 1s .8s; }
 .cups.visible span:last-child { opacity: 1; transform: none; }
 @keyframes steam { 50% { opacity: .6; transform: translate(5px, -10px); } }
+
+.suite .suite-video { max-width: 560px; margin: 0 auto 32px; aspect-ratio: 1; height: auto; }
+.suite .suite-video video { display: block; width: 100%; height: 100%; object-fit: contain; }
