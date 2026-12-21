@@ -8,7 +8,7 @@ Site narratif Boys Love original, en français, consacré à Kaien et Haru.
 - Les fiches des deux personnages
 - Une animation qui les rapproche, de 12 pas jusqu'à « Enfin côte à côte »
 - Des chapitres à lire dans une fenêtre
-- Quatre scènes vidéo
+- Des scènes vidéo
 - La suite de leur histoire, « La nuit d'après »
 - Une ambiance de pluie, à activer avec le bouton « Ambiance »
 
