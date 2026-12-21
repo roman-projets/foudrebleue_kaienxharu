@@ -64,17 +64,26 @@ quoteButtons.forEach((button) => {
   });
 });
 
-let distance = 12;
+/* Sur téléphone, le décompte commence à 9 pas. */
+const isPhone = window.matchMedia("(max-width: 600px)");
+const startDistance = () => (isPhone.matches ? 9 : 12);
 const closerButton = document.querySelector("#closer-button");
 const bondValue = document.querySelector("#bond-value");
 const bondStage = document.querySelector(".bond-stage");
+let distance;
 
-closerButton.addEventListener("click", () => {
-  distance = distance === 0 ? 12 : distance - 3;
+function showDistance(value) {
+  distance = value;
   bondStage.style.setProperty("--progress", (12 - distance) / 12);
   bondStage.classList.toggle("together", distance === 0);
   bondValue.textContent = distance === 0 ? "Enfin côte à côte" : `${distance} pas`;
   closerButton.textContent = distance === 0 ? "Recommencer" : "Les rapprocher";
+}
+
+showDistance(startDistance());
+isPhone.addEventListener("change", () => showDistance(startDistance()));
+closerButton.addEventListener("click", () => {
+  showDistance(distance === 0 ? startDistance() : distance - 3);
 });
 
 const dialog = document.querySelector("#chapter-dialog");
