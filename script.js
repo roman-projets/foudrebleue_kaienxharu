@@ -74,7 +74,9 @@ let distance;
 
 function showDistance(value) {
   distance = value;
-  bondStage.style.setProperty("--progress", (12 - distance) / 12);
+  // Sur téléphone, les images ont un cran de retard : 9 pas montre la position de 12, etc.
+  const delay = isPhone.matches ? 3 : 0;
+  bondStage.style.setProperty("--progress", (12 - distance - delay) / 12);
   bondStage.classList.toggle("together", distance === 0);
   bondValue.textContent = distance === 0 ? "Enfin côte à côte" : `${distance} pas`;
   closerButton.textContent = distance === 0 ? "Recommencer" : "Les rapprocher";
