@@ -1,30 +1,36 @@
 # Entre l'ombre et l'aube
 
-Site narratif Boys Love original consacré à Kaien et Haru. La page présente leurs personnalités, leur rencontre et sept chapitres interactifs dans une direction artistique nocturne et cinématographique.
+Site narratif Boys Love original, en français, consacré à Kaien et Haru.
+
+## Contenu
+
+- Leur rencontre, racontée selon deux points de vue
+- Les fiches des deux personnages
+- Une animation qui les rapproche, de 12 pas jusqu'à « Enfin côte à côte »
+- Des chapitres à lire dans une fenêtre
+- Quatre scènes vidéo
+- La suite de leur histoire, « La nuit d'après »
+- Une ambiance de pluie, à activer avec le bouton « Ambiance »
 
 ## Technologies
 
-- HTML5 sémantique
-- CSS responsive avec animations et préférences de mouvement réduit
-- JavaScript natif pour les points de vue, chapitres et interactions
-- Déploiement statique sur Netlify
+Le site utilise HTML, CSS et JavaScript, sans dépendance ni compilation. Les polices viennent de Google Fonts.
 
 ## Lancer localement
 
-Ouvrez `index.html` directement dans un navigateur, ou servez le dossier avec un serveur statique local.
+Ouvrez `index.html` dans un navigateur, ou lancez un serveur local :
 
 ```bash
 npx serve .
 ```
 
-Le site ne nécessite ni compilation, ni variable d'environnement.
+## Organisation
 
+- `index.html` : structure et textes
+- `styles.css` : style, mise en page et animations
+- `script.js` : interactions
+- Images et vidéos : à la racine du dépôt, à côté de `index.html`
 
-## Ambiance
+## Déploiement
 
-Le bouton « Ambiance » joue une pluie générée par le navigateur (Web Audio). Elle se coupe au lancement d'une vidéo.
-
-## Scènes vidéo
-
-La section « Scènes animées » intègre les quatre fichiers MP4 dans `assets/`.
-Les vidéos utilisent les contrôles natifs du navigateur, `playsinline` pour les mobiles et des affiches JPG pour l'aperçu. Lorsqu'une vidéo démarre, les autres se mettent en pause automatiquement. Pour publier le site, conserver les vidéos et les affiches dans le dossier `assets/`.
+Le site est déployé sur GitHub.
