@@ -46,6 +46,24 @@ const chapters = {
     text: "La librairie avait rouvert. Sous le même auvent, Kaien tenait le parapluie noir, fermé cette fois : il ne pleuvait pas. « Alors pourquoi tu l'as pris ? » demanda Haru. Kaien détourna les yeux vers le ciel encore sombre. « Pour avoir une raison de venir. » Haru sourit. « Tu n'en as plus besoin. » Kaien resta silencieux un long moment, puis murmura : « Reste jusqu'à l'aube. » Ce n'était pas un ordre. Haru s'assit sur la marche et lui fit une place.",
     signature: "Cette fois, personne n'a besoin d'un prétexte",
   },
+  "premiere-neige": {
+    eyebrow: "Chapitre VIII · Neige · 07:20",
+    title: "Le premier hiver",
+    text: "Il avait neigé pendant la nuit. Haru ouvrit les rideaux et resta immobile devant la ville toute blanche. Kaien, lui, n'avait jamais possédé d'écharpe : il disait que le froid ne l'atteignait pas. Haru lui enroula la sienne autour du cou sans demander la permission. Kaien ne protesta pas. Il la porta jusqu'au métro, puis jusqu'au soir, et la rendit seulement en haussant les épaules : « Garde-la. Elle sent comme chez nous. »",
+    signature: "Certains mots ne se disent qu'en passant",
+  },
+  "pere": {
+    eyebrow: "Chapitre IX · Silence · 15:30",
+    title: "La porte entrouverte",
+    text: "Kaien reconnut la silhouette sur le palier avant même de voir son visage. Son père, qu'il n'avait pas revu depuis des années, tenait un sac à la main et cherchait quoi dire. Kaien sentit l'ancien réflexe monter : partir le premier. Une main se glissa dans la sienne. Haru ne dit rien. Il resta simplement à son côté, et Kaien comprit qu'il n'avait plus à fuir pour ne pas être quitté. « Entre, dit-il enfin. On va parler. »",
+    signature: "Rester, c'est aussi faire face",
+  },
+  "feux": {
+    eyebrow: "Chapitre X · Festival · 20:45",
+    title: "Les feux de l'été",
+    text: "Le quartier entier s'était rassemblé au bord de la rivière. Dans la foule, Haru perdit Kaien de vue, puis sentit sa main le retrouver. Le premier feu d'artifice éclata, doré, puis un autre, bleu pâle. Kaien se pencha vers son oreille. Sous le fracas, il murmura les mots qu'il avait gardés si longtemps. Haru fit semblant de ne rien entendre, souriant, les yeux brillants. Puis il serra sa main un peu plus fort. « J'ai entendu », dit-il.",
+    signature: "Il n'a jamais été question de silence, seulement de temps",
+  },
 };
 
 const quoteButtons = document.querySelectorAll("[data-pov]");
